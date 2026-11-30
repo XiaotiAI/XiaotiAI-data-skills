@@ -36,7 +36,7 @@ XiaotiAI Data Skills 将不同平台的数据查询能力拆分成 17 个独立 
 - 📱 **社交与内容研究**：覆盖小红书、抖音、TikTok、Instagram、Facebook、微博、X、YouTube 等平台；
 - 🔎 **多种研究入口**：关键词、平台链接、商品 ID、ASIN、店铺/账号标识和图片地址，具体以对应 skill 支持范围为准；
 - 🧩 **按需加载**：先读取 `SKILL.md`，再按任务加载 `references/` 中的参数、Recipe 和异常处理说明；
-- 📦 **独立安装**：每个 skill 目录都可以单独复制和维护，不要求一次安装全部 17 个；
+- 📦 **独立使用**：每个 skill 目录结构完整，可以从整仓库中单独复制，或使用 Git 的稀疏检出只获取目标目录；GitHub 网页的 `Download ZIP` 会下载整个仓库。
 - 🔐 **认证边界清晰**：认证和连接方式写在各 skill 的说明中，密钥、Cookie、Token 不进入仓库。
 
 ## 🚀 快速开始
@@ -47,6 +47,18 @@ XiaotiAI Data Skills 将不同平台的数据查询能力拆分成 17 个独立 
 git clone https://github.com/XiaotiAI/XiaotiAI-data-skills.git
 cd XiaotiAI-data-skills
 ```
+
+如果只需要一个 skill，可以使用 Git 稀疏检出。例如只获取 1688 货源助手：
+
+```bash
+git clone --filter=blob:none --no-checkout https://github.com/XiaotiAI/XiaotiAI-data-skills.git
+cd XiaotiAI-data-skills
+git sparse-checkout init --cone
+git sparse-checkout set xt-1688-sourcing-assistant
+git checkout main
+```
+
+不使用 Git 时，也可以先下载整个 ZIP，再只复制需要的 skill 目录。GitHub 网页目前没有直接下载单个文件夹的 `Download ZIP` 按钮。
 
 ### 2. 查看可用 skill
 
