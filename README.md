@@ -22,6 +22,8 @@
 
 XiaotiAI Data Skills 将不同平台的数据查询能力拆分成 17 个独立 skill，帮助支持 Agent Skills 的 AI 客户端完成商品选品、货源研究、账号对标、内容分析和评论洞察。
 
+官网：[XT HARNESS HUB](https://xt.gbotai.cn/)：让你的 Agent 一键接入模型、数据与全套营销能力，从选题、竞品到内容创作和数据回收，快速变身懂运营的营销专家。
+
 本仓库主要负责三件事：
 
 1. 提供可下载、可复制的 skill 目录；
