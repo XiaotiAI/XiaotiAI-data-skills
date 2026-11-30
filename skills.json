@@ -1,0 +1,125 @@
+{
+  "total": 17,
+  "repository": "https://github.com/XiaotiAI/XiaotiAI-data-skills",
+  "skills": [
+    {
+      "name": "xt-1688-sourcing-assistant",
+      "slug": "xt-1688-sourcing-assistant",
+      "version": "1.0.0",
+      "directory": "xt-1688-sourcing-assistant",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-1688-sourcing-assistant"
+    },
+    {
+      "name": "xt-aliexpress-product-assistant",
+      "slug": "xt-aliexpress-product-assistant",
+      "version": "1.0.0",
+      "directory": "xt-aliexpress-product-assistant",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-aliexpress-product-assistant"
+    },
+    {
+      "name": "xt-amazon-product-assistant",
+      "slug": "xt-amazon-product-assistant",
+      "version": "1.0.0",
+      "directory": "xt-amazon-product-assistant",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-amazon-product-assistant"
+    },
+    {
+      "name": "xt-douyin",
+      "slug": "xt-douyin",
+      "version": "1.0.0",
+      "directory": "xt-douyin",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-douyin"
+    },
+    {
+      "name": "xt-facebook",
+      "slug": "xt-facebook",
+      "version": "1.0.0",
+      "directory": "xt-facebook",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-facebook"
+    },
+    {
+      "name": "xt-instagram",
+      "slug": "xt-instagram",
+      "version": "1.0.0",
+      "directory": "xt-instagram",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-instagram"
+    },
+    {
+      "name": "xt-kuaishou",
+      "slug": "xt-kuaishou",
+      "version": "1.0.0",
+      "directory": "xt-kuaishou",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-kuaishou"
+    },
+    {
+      "name": "xt-linkedin",
+      "slug": "xt-linkedin",
+      "version": "1.0.0",
+      "directory": "xt-linkedin",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-linkedin"
+    },
+    {
+      "name": "xt-reddit",
+      "slug": "xt-reddit",
+      "version": "1.0.0",
+      "directory": "xt-reddit",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-reddit"
+    },
+    {
+      "name": "xt-threads",
+      "slug": "xt-threads",
+      "version": "1.0.0",
+      "directory": "xt-threads",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-threads"
+    },
+    {
+      "name": "xt-tiktok",
+      "slug": "xt-tiktok",
+      "version": "1.0.0",
+      "directory": "xt-tiktok",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-tiktok"
+    },
+    {
+      "name": "xt-tiktok-shop-product-assistant",
+      "slug": "xt-tiktok-shop-product-assistant",
+      "version": "1.0.0",
+      "directory": "xt-tiktok-shop-product-assistant",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-tiktok-shop-product-assistant"
+    },
+    {
+      "name": "xt-twitter",
+      "slug": "xt-twitter",
+      "version": "1.0.0",
+      "directory": "xt-twitter",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-twitter"
+    },
+    {
+      "name": "xt-wechat",
+      "slug": "xt-wechat-optimized",
+      "version": "1.0.0",
+      "directory": "xt-wechat-optimized",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-wechat-optimized"
+    },
+    {
+      "name": "xt-weibo",
+      "slug": "xt-weibo",
+      "version": "1.0.0",
+      "directory": "xt-weibo",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-weibo"
+    },
+    {
+      "name": "xt-xiaohongshu",
+      "slug": "xt-xiaohongshu",
+      "version": "1.0.0",
+      "directory": "xt-xiaohongshu",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-xiaohongshu"
+    },
+    {
+      "name": "xt-youtube",
+      "slug": "xt-youtube",
+      "version": "1.0.0",
+      "directory": "xt-youtube",
+      "homepage": "https://github.com/XiaotiAI/XiaotiAI-data-skills/tree/main/xt-youtube"
+    }
+  ]
+}
