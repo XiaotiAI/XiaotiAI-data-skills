@@ -181,7 +181,7 @@ xt-amazon-product-assistant/
 
 ### Q1：GitHub 仓库克隆下来后就能直接运行吗？
 
-不能直接一概而论。GitHub 负责分发 skill 文件，AI 客户端还需要能够加载对应目录，并且对应的连接器或工具必须可见。请按目标 skill 的 `INSTALL.md` 完成检查。
+不能直接一概而论。GitHub 负责分发 skill 文件，AI 客户端还需要能够加载对应目录，并且对应的连接器或工具必须可见。如果目标 skill 提供 `INSTALL.md`，请按其中步骤检查；如果没有，请参照该目录的 `SKILL.md` 和 `references/` 下的连接说明完成配置。
 
 ### Q2：需要一次安装全部 17 个 skill 吗？
 
